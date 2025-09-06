@@ -12,7 +12,7 @@ def stock_picker(prices)
       lowest_idx = idx
     end
 
-    if price - lowest > profit
+    if price - best_buy > profit
       profit = price - best_buy
       result = [lowest_idx, idx]
     end
